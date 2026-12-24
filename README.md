@@ -65,7 +65,7 @@
 建议使用 Node.js 24。pnpm 版本以 `package.json` 的 `packageManager` 为准，当前为 `12.18.0`。默认配置包含两个平台的同源转发，运行环境需能够访问对应的上游服务。[项目清单](package.json) · [环境变量示例](.env.example)
 
 ```bash
-git clone https://github.com/halifox/whats-this-melody.git
+git clone https://github.com/halifox/whats_this_melody.git
 cd whats-this-melody
 pnpm install --frozen-lockfile
 pnpm dev
@@ -124,7 +124,7 @@ pnpm exec wrangler deploy --keep-vars
 
 ## 参与贡献
 
-欢迎提交问题、功能建议和 Pull Request。反馈时请附上平台、页面地址、浏览器版本、复现步骤和实际结果。[提交 Issue](https://github.com/halifox/whats-this-melody/issues)
+欢迎提交问题、功能建议和 Pull Request。反馈时请附上平台、页面地址、浏览器版本、复现步骤和实际结果。[提交 Issue](https://github.com/halifox/whats_this_melody/issues)
 
 提交前可运行以下检查。
 
